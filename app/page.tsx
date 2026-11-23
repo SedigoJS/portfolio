@@ -123,10 +123,6 @@ const WORK = [
       detail: "Using Claude and other AI development tools to research, prototype, debug, and improve software workflows while reviewing and validating generated code.",
     },
     {
-      label: "Data and Documentation",
-      detail: "Accurate record management, spreadsheet organization, and structured document handling.",
-    },
-    {
       label: "Operations Support",
       detail: "Organizing case files, preparing documents, and managing office workflows with accuracy and deadline discipline.",
     },

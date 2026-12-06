@@ -22,18 +22,18 @@ import { ArrowUpRight, Mail, ArrowRight } from "lucide-react";
 
 const PROFILE = {
   name: "Joshua Sedigo",
-  role: "Fullstack Web Developer | React, Next.js, TypeScript, PostgreSQL",
-  location: "Rizal, Philippines",
+  role: "Software Engineer | Fullstack & AI",
+  location: "San Mateo, Rizal, Philippines",
   lat: 14.6030,
   lon: 121.3080,
   tagline:
-    "I build full-stack web applications and practical automation tools, working across responsive interfaces, APIs, databases, Python scripts, and cloud deployment.",
-  bio: "I work across web development, data management, and legal administration, creating user-friendly websites, maintaining accurate records, and assisting with legal documentation and administrative tasks. My focus is on delivering reliable, detail-oriented solutions that improve productivity and support business success.",
+    "I build fullstack web applications and AI automation end to end—from database schema and APIs to responsive UI, cutting manual legal and operational workload.",
+  bio: "Software engineer building fullstack web apps and AI automation end to end. I care about practical systems that remove repetitive work and make complex workflows easier to run. At Global Strategic Business Process Solutions, I build internal React, Next.js, TypeScript, and Python tools that automate document and spreadsheet processing, cutting manual workload by about 20%. I work with PostgreSQL, Prisma, Supabase, Docker, and deployments on Vercel and Cloudflare.",
   email: "sedigojs@gmail.com",
   social: [
     { label: "GitHub", href: "https://github.com/SedigoJS" },
     { label: "CV Resume", href: "/Joshua_Sedigo_Resume.pdf", download: true },
-    { label: "LinkedIn", href: "https://linkedin.com/in/joshua-sedigo-463bb2341" },
+    { label: "LinkedIn", href: "https://linkedin.com/in/joshua-sedigo" },
   ],
 };
 
@@ -41,29 +41,29 @@ const WORK = [
   {
     index: "01",
     year: "2026",
+    title: "Trade Signal",
+    description:
+      "Self-learning Binance USDT-M perpetual futures bot that chooses direction, leverage, position size, and stop/target levels on real market prices, paired with a live Next.js dashboard.",
+    tags: ["Q-Learning", "Binance API", "Next.js 16", "PostgreSQL", "Docker"],
+    href: "https://github.com/SedigoJS",
+  },
+  {
+    index: "02",
+    year: "2026",
+    title: "ATLAS AI",
+    description:
+      "Local-first AI assistant with FastAPI backend, Ollama inference, persistent SQLite memory, approval-gated tool execution, and Next.js control panel.",
+    tags: ["Local LLM", "FastAPI", "Ollama", "SQLite", "Next.js"],
+    href: "https://github.com/SedigoJS",
+  },
+  {
+    index: "03",
+    year: "2026",
     title: "Lume E-Commerce",
     description:
       "Full-stack e-commerce store with product discovery, cart management, and Stripe Checkout, backed by Prisma and PostgreSQL.",
     tags: ["Online Store", "E-commerce", "Neon PostgreSQL", "Stripe"],
     href: "https://lume-ecommerce.vercel.app/",
-  },
-  {
-    index: "02",
-    year: "2024",
-    title: "LMS x AAI",
-    description:
-      "Learning management system for courses, assignments, and quizzes, with REST APIs and role-based access for admins, teachers, and students.",
-    tags: ["Role-Based Access", "Education Platform", "Full Stack"],
-    href: "https://cwd-lms.vercel.app/",
-  },
-  {
-    index: "03",
-    year: "2024",
-    title: "SurfxBini",
-    description:
-      "Promo platform where users submit entries and staff validate them in an admin CMS, with AWS cloud storage for media and file uploads.",
-    tags: ["CMS", "Admin Panel", "User Submissions", "Full Stack"],
-    href: "https://bini-con.vercel.app/",
   },
   {
     index: "04",
@@ -84,49 +84,49 @@ const WORK = [
   {
     index: "05",
     year: "2024",
-    title: "Randomizer",
+    title: "LMS x AAI",
     description:
-      "A spin-wheel web app for random selection used in giveaways, decisions, and interactive activities.",
-    tags: ["Animations", "Dynamic UI", "Web App", "Full Stack"],
-    href: "https://randomizer-cwd.vercel.app/",
+      "Learning management system for courses, assignments, and quizzes, with REST APIs and role-based access for admins, teachers, and students.",
+    tags: ["Role-Based Access", "Education Platform", "Full Stack"],
+    href: "https://cwd-lms.vercel.app/",
   },
   {
     index: "06",
     year: "2024",
-    title: "CloudCast",
+    title: "Surf x Bini",
     description:
-      "A weather app providing real-time forecasts and location-based weather data via API integration.",
-    tags: ["API", "Weather App", "Music App", "Next.js", "Full Stack"],
-    href: "https://cloudcast-sy.vercel.app/",
+      "Promo platform where users submit entries and staff validate them in an admin CMS, with AWS cloud storage for media and file uploads.",
+    tags: ["CMS", "Admin Panel", "User Submissions", "AWS S3"],
+    href: "https://bini-con.vercel.app/",
   },
 ];
 
-  const CAPABILITIES = [
-    {
-      label: "Frontend Development",
-      detail: "Building responsive, accessible interfaces with React, Next.js, TypeScript, and Tailwind CSS, with reusable components.",
-    },
-    {
-      label: "Backend Development",
-      detail: "Designing REST APIs and data models with Node.js, Python, Prisma, PostgreSQL, and Supabase, including authentication, role-based access, and payment integrations.",
-    },
-    {
-      label: "Deployment and Tooling",
-      detail: "Shipping projects through Git, GitHub, and CI/CD pipelines, with deployment and infrastructure using Vercel, Railway, Cloudflare, and AWS.",
-    },
-    {
-      label: "Automation Tools",
-      detail: "Building web tools and scripts with Python and JavaScript that process Excel, Word, and PDF files, including OCR, document generation, and AI-assisted workflows using Claude.",
-    },
-    {
-      label: "AI-Assisted Development",
-      detail: "Using Claude and other AI development tools to research, prototype, debug, and improve software workflows while reviewing and validating generated code.",
-    },
-    {
-      label: "Operations Support",
-      detail: "Organizing case files, preparing documents, and managing office workflows with accuracy and deadline discipline.",
-    },
-  ];
+const CAPABILITIES = [
+  {
+    label: "Frontend Development",
+    detail: "Building responsive, accessible interfaces with React, Next.js, TypeScript, Tailwind CSS, and shadcn/ui with reusable components.",
+  },
+  {
+    label: "Backend & Data",
+    detail: "Designing REST APIs, schema migrations, and data models with Node.js, Python, FastAPI, Prisma, PostgreSQL, Drizzle ORM, SQLite, and Supabase.",
+  },
+  {
+    label: "AI & Machine Learning",
+    detail: "Building self-learning trading systems with tabular Q-learning and walk-forward testing, plus local LLM agents using FastAPI, Ollama, and tool registries.",
+  },
+  {
+    label: "Document & Process Automation",
+    detail: "Creating legal and enterprise web tools with Tesseract.js OCR, PDF.js, SheetJS, Docx, pdf-lib, and Puppeteer to automate document workflows.",
+  },
+  {
+    label: "Deployment & Infrastructure",
+    detail: "Shipping containerized apps and services via Docker, Git, GitHub CI/CD pipelines, Vercel, Cloudflare, AWS S3, and Railway.",
+  },
+  {
+    label: "Operations & Workflow Discipline",
+    detail: "Organizing complex case files, standardizing outputs, and delivering reliable software solutions under strict deadlines.",
+  },
+];
 
 // ---------------------------------------------------------------------------
 // HOOKS
@@ -333,7 +333,6 @@ function WorkRow({ item, delay }: { item: (typeof WORK)[number]; delay: number }
 
   return (
     <Reveal delay={delay}>
-      {/* CHANGED: outer <a> → <div> to avoid nested anchor error */}
       <div
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
@@ -650,7 +649,7 @@ function Contact() {
 // ROOT
 // ---------------------------------------------------------------------------
 
-export default function Portfolio() {
+export default function Portfolio codebase() {
   return (
     <div
       style={{

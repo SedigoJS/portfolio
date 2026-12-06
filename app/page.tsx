@@ -649,7 +649,7 @@ function Contact() {
 // ROOT
 // ---------------------------------------------------------------------------
 
-export default function Portfolio codebase() {
+export default function Portfolio() {
   return (
     <div
       style={{

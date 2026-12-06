@@ -1,0 +1,26 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8A868"/>
+      <stop offset="55%" stop-color="#D98E4C"/>
+      <stop offset="100%" stop-color="#B0703A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Panel background -->
+  <rect width="180" height="180" rx="40" fill="#0E0D12"/>
+
+  <!-- Subtle instrument grid lines -->
+  <path d="M20 40 H160" stroke="#2A2832" stroke-width="2"/>
+  <path d="M20 140 H160" stroke="#2A2832" stroke-width="2"/>
+  <circle cx="28" cy="40" r="3" fill="#5B8C7B"/>
+  <circle cx="152" cy="140" r="3" fill="#D98E4C"/>
+
+  <!-- JS monogram -->
+  <text x="90" y="118" text-anchor="middle" fill="url(#copper)"
+        font-family="Georgia, 'Times New Roman', serif" font-weight="600"
+        font-size="78" letter-spacing="-2">JS</text>
+
+  <!-- Terminal cursor accent -->
+  <rect x="126" y="98" width="12" height="14" fill="#D98E4C" opacity="0.9"/>
+</svg>

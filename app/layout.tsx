@@ -3,9 +3,9 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'JS - Portfolio',
-  description: 'Web Developer | Data Entry Specialist | Legal Assistant',
-  generator: 'v0.app',
+  title: 'Joshua Sedigo — Software Engineer | Fullstack & AI',
+  description:
+    'Fullstack engineer building web apps and AI automation end to end — React, Next.js, TypeScript, Python, PostgreSQL.',
 }
 
 export const viewport: Viewport = {
